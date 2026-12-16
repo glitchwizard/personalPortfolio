@@ -4,7 +4,7 @@ import { projects, records } from './work';
 import vinyl from '../assets/studio/vinyl.webp';
 import mechanism from '../assets/studio/mechanism.webp';
 import performance from '../assets/studio/circus-mc.jpg';
-import sketch from '../assets/studio/sketch.webp';
+import Sketchbook from './Sketchbook';
 import './Studio.css';
 
 const externalArrow = (
@@ -159,13 +159,7 @@ export default function App() {
               <h3>Circus MC</h3>
               <p className="desc">SOAK 2026 · Video by Adam Williams</p>
             </article>
-            <article>
-              <figure className="cover gw-pl">
-                <img loading="lazy" src={sketch} alt="" />
-              </figure>
-              <h3>Hand-drawn art</h3>
-              <p className="desc">Drawings coming soon</p>
-            </article>
+            <Sketchbook />
           </div>
         </section>
         <section className="gw-about" id="About" aria-labelledby="about-heading">
