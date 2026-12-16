@@ -186,9 +186,6 @@ nav a,
 }
 .gw-stage {
   position: relative;
-  display: grid;
-  justify-items: center;
-  align-self: center;
 }
 .gw-orb {
   width: 100%;
@@ -196,35 +193,29 @@ nav a,
   display: block;
 }
 .gw-motion {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
   cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
   border: 1px solid #ffffff38;
+  border-radius: 50%;
   background: var(--ink);
-  color: var(--paper);
-  font:
-    400 11px/1.2 'IBM Plex Mono',
-    Menlo,
-    monospace;
-  border-radius: 50px;
-  padding: 9px 15px;
-  min-height: 34px;
-  white-space: nowrap;
+  color: var(--lime);
+}
+/* Keep the hit area 44px wide without enlarging the visible control. */
+.gw-motion::after {
+  content: '';
+  position: absolute;
+  inset: -7px;
+  border-radius: 50%;
 }
 .gw-motion:hover {
   border-color: var(--lime);
-}
-.gw-indicator {
-  color: var(--lime);
-  display: block;
-  width: 9px;
-  height: 10px;
-  background: currentColor;
-  clip-path: polygon(0 0, 100% 50%, 0 100%);
-}
-[aria-pressed='true'] .gw-indicator {
-  clip-path: polygon(0 0, 34% 0, 34% 100%, 66% 100%, 66% 0, 100% 0, 100% 100%, 0 100%);
 }
 .gw-line {
   margin: 0 var(--pad);
@@ -565,11 +556,6 @@ h3 {
   }
   .gw-brand {
     font-size: 18px;
-  }
-}
-@media (pointer: coarse) {
-  .gw-motion {
-    min-height: 44px;
   }
 }
 @media (prefers-reduced-motion: no-preference) {

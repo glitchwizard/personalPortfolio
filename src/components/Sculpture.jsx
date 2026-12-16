@@ -4,19 +4,16 @@ import drawOrb from './drawOrb';
 export default function Sculpture() {
   const canvas = useRef(null);
   const angle = useRef(0.59);
-  const [playing, setPlaying] = useState(false);
-  const [reduced, setReduced] = useState(false);
+  const [motion] = useState(() => window.matchMedia('(prefers-reduced-motion: reduce)'));
+  const [playing, setPlaying] = useState(!motion.matches);
 
   useEffect(() => {
-    const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
-    function syncPreference() {
-      setReduced(motion.matches);
+    function pauseIfReduced() {
       if (motion.matches) setPlaying(false);
     }
-    syncPreference();
-    motion.addEventListener('change', syncPreference);
-    return () => motion.removeEventListener('change', syncPreference);
-  }, []);
+    motion.addEventListener('change', pauseIfReduced);
+    return () => motion.removeEventListener('change', pauseIfReduced);
+  }, [motion]);
 
   useEffect(() => {
     const orb = canvas.current;
@@ -44,7 +41,7 @@ export default function Sculpture() {
     function sync() {
       cancelAnimationFrame(frame);
       previous = 0;
-      if (playing && visible && !document.hidden && !reduced) frame = requestAnimationFrame(tick);
+      if (playing && visible && !document.hidden) frame = requestAnimationFrame(tick);
     }
 
     const size = new window.ResizeObserver(resize);
@@ -61,16 +58,7 @@ export default function Sculpture() {
       document.removeEventListener('visibilitychange', sync);
       cancelAnimationFrame(frame);
     };
-  }, [playing, reduced]);
-
-  function toggle() {
-    if (reduced) {
-      angle.current += 0.64;
-      drawOrb(canvas.current, angle.current);
-    } else {
-      setPlaying((current) => !current);
-    }
-  }
+  }, [playing]);
 
   return (
     <div className="gw-stage">
@@ -83,11 +71,12 @@ export default function Sculpture() {
       <button
         type="button"
         className="gw-motion"
-        onClick={toggle}
-        aria-pressed={reduced ? undefined : playing}
+        onClick={() => setPlaying((current) => !current)}
+        aria-label={playing ? 'Pause animation' : 'Play animation'}
       >
-        <span className="gw-indicator" aria-hidden="true" />
-        {reduced ? 'Rotate sculpture' : playing ? 'Pause animation' : 'Animate sculpture'}
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+          <path d={playing ? 'M3 2h3.5v12H3zm6.5 0H13v12H9.5z' : 'M4 2l10 6-10 6z'} />
+        </svg>
       </button>
     </div>
   );
