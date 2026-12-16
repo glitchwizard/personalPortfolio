@@ -8,43 +8,38 @@
   display: grid;
   place-items: center;
   isolation: isolate;
-  overflow: hidden;
   aspect-ratio: 2.05;
   margin-bottom: 17px;
-  background:
-    radial-gradient(#f1ffe626 0.8px, transparent 1px) 0 0 / 14px 14px,
-    radial-gradient(ellipse at 51% 57%, #4c5443, transparent 83%),
-    #1b221f;
 }
 
 .book-fan img {
   position: absolute;
-  height: 78%;
+  height: 81%;
   width: auto;
   box-shadow:
-    0 2px 3px #0c10093b,
-    0 6px 16px #0b0c0a57;
-  transform: translate(var(--x, 0%), var(--y, -3%)) rotate(var(--tilt, 0deg));
+    0 2px 4px #0003,
+    0 9px 18px #0005;
+  transform: translate(var(--x, 0%), var(--y, -4%)) rotate(var(--tilt, 0deg));
 }
 
 .book-fan img:nth-child(1) {
-  --x: -95%;
-  --y: 4%;
+  --x: -85%;
+  --y: 2%;
   --tilt: -14deg;
 }
 .book-fan img:nth-child(2) {
-  --x: 95%;
-  --y: 4%;
+  --x: 85%;
+  --y: 2%;
   --tilt: 14deg;
 }
 .book-fan img:nth-child(3) {
-  --x: -48%;
-  --y: 0%;
+  --x: -43%;
+  --y: -1%;
   --tilt: -7deg;
 }
 .book-fan img:nth-child(4) {
-  --x: 48%;
-  --y: 0%;
+  --x: 43%;
+  --y: -1%;
   --tilt: 7deg;
 }
 
@@ -227,6 +222,7 @@ html:has(.book-viewer[open]) {
 }
 @container studio (max-width: 570px) {
   .book-fan {
+    --spread: 1.08;
     aspect-ratio: 1.85;
     margin-bottom: 15px;
   }
@@ -236,8 +232,8 @@ html:has(.book-viewer[open]) {
     transition: transform 440ms cubic-bezier(0.17, 0.66, 0.2, 1);
   }
   .gw-book:has(.book-open:is(:hover, :focus-visible)) .book-fan img {
-    transform: translate(calc(var(--x, 0%) * 1.12), var(--y, -5%))
-      rotate(calc(var(--tilt, 0deg) * 1.12));
+    transform: translate(calc(var(--x, 0%) * var(--spread, 1.2)), var(--y, -8%))
+      rotate(calc(var(--tilt, 0deg) * var(--spread, 1.2)));
   }
   .book-page {
     animation: book-reveal 180ms ease-out;
