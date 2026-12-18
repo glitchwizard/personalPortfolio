@@ -80,6 +80,8 @@ See also the list of [contributors](https://github.com/glitchwizard/personalPort
 
 This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details
 
+Joel’s two *Frozen Section* photographs from Mickey’s Storybook Express at Shanghai Disneyland ([first photo](https://www.flickr.com/photos/frikitiki/27787681364/), [second photo](https://www.flickr.com/photos/frikitiki/27787687814/)) are licensed separately under [CC BY-ND 2.0](https://creativecommons.org/licenses/by-nd/2.0/).
+
 ## Acknowledgments
 
 * [Epicodus](https://www.epicodus.com/) for teaching me how to do any of this at all. 

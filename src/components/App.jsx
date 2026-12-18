@@ -2,7 +2,8 @@ import React from 'react';
 import Sculpture from './Sculpture';
 import { projects, records } from './work';
 import vinyl from '../assets/studio/vinyl.webp';
-import mechanism from '../assets/studio/mechanism.webp';
+import marshmallowRaised from '../assets/marshmallow/27787681364_2d7602e31b_b.jpg';
+import marshmallowOutstretched from '../assets/marshmallow/27787687814_2705122ca0_b.jpg';
 import performance from '../assets/studio/circus-mc.jpg';
 import Sketchbook from './Sketchbook';
 import './Studio.css';
@@ -132,18 +133,48 @@ export default function App() {
             <h2>Stage &amp; sketchbook</h2>
           </div>
           <article className="gw-machine">
-            <figure className="print">
-              <img loading="lazy" src={mechanism} alt="" />
-            </figure>
             <div className="gw-mech-copy">
-              <div className="gw-mono">Mechanical design · Shanghai Disney</div>
-              <h3>Inside a 16-foot parade puppet</h3>
+              <div>
+                <div className="gw-mono">Mechanical design · Shanghai Disneyland</div>
+                <h3>Inside a 16-foot parade puppet</h3>
+              </div>
               <p className="desc">
                 I designed the float chassis and the skeleton inside Marshmallow, the snow monster from{' '}
                 <em>Frozen</em>. Then I worked with the fabrication team to get the joints moving
                 smoothly.
               </p>
             </div>
+            <figure className="gw-parade">
+              <img
+                loading="lazy"
+                src={marshmallowRaised}
+                width="1024"
+                height="768"
+                alt="Marshmallow towers over the Shanghai Disneyland crowd with one hand raised beside his face."
+              />
+              <img
+                loading="lazy"
+                src={marshmallowOutstretched}
+                width="1024"
+                height="768"
+                alt="Four seconds later, Marshmallow leans forward with both arms outstretched."
+              />
+              <figcaption>
+                <span>
+                  Four seconds apart in <em>Mickey’s Storybook Express</em>, June 16, 2016.
+                </span>
+                <span className="gw-photo-credit">
+                  <span>“Frozen Section” by Joel</span>
+                  <span>
+                    <a href="https://www.flickr.com/photos/frikitiki/27787681364/">Photo 1</a> /{' '}
+                    <a href="https://www.flickr.com/photos/frikitiki/27787687814/">Photo 2</a> ·{' '}
+                    <a href="https://creativecommons.org/licenses/by-nd/2.0/" rel="license">
+                      CC BY-ND 2.0
+                    </a>
+                  </span>
+                </span>
+              </figcaption>
+            </figure>
           </article>
           <div className="gw-twins">
             <article>
