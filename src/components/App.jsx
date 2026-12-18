@@ -3,7 +3,8 @@ import Sculpture from './Sculpture';
 import SiteHeader from './SiteHeader';
 import SiteFooter from './SiteFooter';
 import { externalArrow } from './SiteNavigation';
-import { projects, records } from './work';
+import { records } from './work';
+import SelectedWork from './SelectedWork';
 import vinyl from '../assets/studio/vinyl.webp';
 import Marshmallow from './Marshmallow';
 import PhotoNotes from './PhotoNotes';
@@ -56,21 +57,7 @@ export default function App() {
             <h2 id="work-heading">Selected work</h2>
             <span className="gw-mono">2023 — 2026</span>
           </div>
-          <div className="gw-grid">
-            {projects.map((project) => (
-              <article key={project.name}>
-                <figure className="cover">
-                  <img loading="lazy" src={project.image} alt="" width="960" height="624" />
-                </figure>
-                <div className="gw-meta gw-mono">
-                  <span>{project.field}</span>
-                  <span>{project.years}</span>
-                </div>
-                <h3>{project.name}</h3>
-                <p className="desc">{project.description}</p>
-              </article>
-            ))}
-          </div>
+          <SelectedWork />
           <section className="gw-band" aria-labelledby="music">
             <figure className="print">
               <img loading="lazy" src={vinyl} alt="" />

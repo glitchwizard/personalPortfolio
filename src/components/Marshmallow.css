@@ -24,12 +24,14 @@
   width: fit-content;
   text-wrap: balance;
 }
-.machine-cover h3,
-.machine-build h2 {
+.machine-cover h3 {
   margin: 10px 0 16px;
   font-size: clamp(32px, 5.5cqw, 70px);
   font-weight: 600;
   line-height: 1.05;
+}
+.machine-project .gw-dimension {
+  margin-top: 16px;
 }
 .gw-machine .gw-dimension {
   display: flex;
@@ -98,98 +100,6 @@
   background: var(--lime);
 }
 .machine-cover img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-html:has(.machine-project[open]) {
-  overflow: hidden;
-}
-.machine-project {
-  --spread: min(1180px, 91vw);
-  position: fixed;
-  inset: 0;
-  margin: 0;
-  padding: 0;
-  width: 100%;
-  height: 100%;
-  height: 100dvh;
-  max-width: none;
-  max-height: none;
-  border: 0;
-  color: var(--paper);
-  background:
-    linear-gradient(115deg, transparent 5%, var(--ink) 68%),
-    linear-gradient(#b6edcb08 1px, transparent 1px) 0 0 / 30px 30px,
-    linear-gradient(90deg, #b6edcb08 1px, transparent 1px) 0 0 / 30px 30px,
-    var(--ink);
-  overflow: auto;
-  overscroll-behavior: contain;
-  container: project / inline-size;
-  scroll-padding-top: 80px;
-}
-.machine-pages {
-  width: var(--spread);
-  margin-inline: auto;
-  padding-block: clamp(28px, 4cqw, 66px);
-}
-.machine-build {
-  display: grid;
-  grid-template-columns: 42fr 58fr;
-  column-gap: clamp(28px, 5cqw, 76px);
-  grid-template-rows: auto auto;
-  grid-template-areas: 'heading sequence' 'story sequence';
-}
-.machine-build header {
-  grid-area: heading;
-  align-self: end;
-  width: fit-content;
-}
-.machine-build h2 {
-  font-size: min(5.9cqw, 76px);
-}
-.machine-story {
-  grid-area: story;
-  align-self: start;
-  padding-top: clamp(22px, 3cqw, 38px);
-  font-size: clamp(16px, 1.42cqw, 19px);
-  line-height: 1.55;
-  text-wrap: pretty;
-  color: #cbd1ca;
-}
-.machine-story p + p {
-  margin-top: 1em;
-}
-.parade-sequence {
-  grid-area: sequence;
-  isolation: isolate;
-  align-self: center;
-}
-.gw-parade {
-  position: relative;
-  display: grid;
-  align-items: center;
-  padding: 6px;
-}
-/* Registration marks sit outside the uncropped photo. */
-.gw-parade::before,
-.gw-parade::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  background:
-    linear-gradient(var(--lime), var(--lime)) left top / 14px 1px,
-    linear-gradient(var(--lime), var(--lime)) left top / 1px 14px,
-    linear-gradient(var(--lime), var(--lime)) right top / 14px 1px,
-    linear-gradient(var(--lime), var(--lime)) right top / 1px 14px;
-  background-repeat: no-repeat;
-}
-.gw-parade::after {
-  transform: scaleY(-1);
-}
-.gw-parade img {
-  grid-area: 1 / 1;
   display: block;
   width: 100%;
   height: auto;
@@ -406,23 +316,6 @@ html:has(.machine-project[open]) {
   }
   .machine-cover h3 {
     font-size: clamp(32px, 10cqw, 54px);
-  }
-}
-@container project (max-width: 850px) {
-  .machine-build {
-    grid-template-columns: 1fr;
-    gap: 26px;
-    grid-template-areas: 'heading' 'sequence' 'story';
-    grid-template-rows: auto;
-  }
-  .machine-pages {
-    max-width: 630px;
-  }
-  .machine-build h2 {
-    font-size: clamp(36px, 11.5cqw, 64px);
-  }
-  .machine-story {
-    padding-top: 0;
   }
 }
 @container project (min-width: 620px) and (max-width: 960px) {

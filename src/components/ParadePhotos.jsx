@@ -52,11 +52,11 @@ export default function ParadePhotos() {
 
   return (
     <figure
-      className="parade-sequence"
+      className="project-visual parade-sequence"
       data-dragging={position !== null}
       style={{ '--parade-progress': progress }}
     >
-      <div className="gw-parade" id="parade-photos">
+      <div className="project-frame gw-parade" id="parade-photos">
         {photos.map((photo, i) => (
           <img
             key={photo.src}

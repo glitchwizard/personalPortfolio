@@ -255,6 +255,34 @@ h2 {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 36px var(--gut);
 }
+.gw-grid article {
+  position: relative;
+}
+.work-open {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 8px;
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: left;
+  letter-spacing: inherit;
+  cursor: pointer;
+}
+.work-open svg {
+  flex: none;
+  color: var(--lime);
+}
+.work-open::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+.work-open:is(:hover, :focus-visible) {
+  color: var(--lime);
+}
 .cover {
   isolation: isolate;
   position: relative;
