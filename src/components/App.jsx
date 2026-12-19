@@ -4,6 +4,7 @@ import SiteHeader from './SiteHeader';
 import SiteFooter from './SiteFooter';
 import { externalArrow } from './SiteNavigation';
 import { records } from './work';
+import Development from './Development';
 import SelectedWork from './SelectedWork';
 import vinyl from '../assets/studio/vinyl.webp';
 import Marshmallow from './Marshmallow';
@@ -52,6 +53,7 @@ export default function App() {
           <i />
           <span>Art</span>
         </div>
+        <Development />
         <section className="gw-work" id="Portfolio" aria-labelledby="work-heading">
           <div className="section-heading">
             <h2 id="work-heading">Selected work</h2>

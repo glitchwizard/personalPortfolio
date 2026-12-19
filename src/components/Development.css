@@ -1,0 +1,128 @@
+.gw-development {
+  display: grid;
+  grid-template-columns: 1.12fr 1fr;
+  align-items: center;
+  gap: clamp(32px, 6cqw, 80px);
+  margin-inline: var(--pad);
+  padding-block: clamp(32px, 4.7cqw, 62px);
+  border-bottom: 1px solid var(--hair);
+}
+.gw-development h2 {
+  margin-bottom: clamp(23px, 2.7cqw, 36px);
+}
+.gw-development h2 span {
+  color: var(--lime);
+}
+.gw-service {
+  display: grid;
+  grid-template-columns: clamp(25px, 2.6cqw, 34px) 1fr;
+  gap: clamp(14px, 1.65cqw, 22px);
+}
+.gw-service + .gw-service {
+  margin-top: clamp(18px, 1.8cqw, 26px);
+  padding-top: clamp(18px, 1.8cqw, 26px);
+  border-top: 1px solid var(--hair);
+}
+.gw-service > svg {
+  width: 100%;
+  stroke: var(--lime);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.7;
+  fill: none;
+}
+.gw-service h3 {
+  font-size: clamp(20px, 2cqw, 26px);
+}
+.gw-service .desc {
+  margin-top: 6px;
+  max-width: 53ch;
+  font-size: clamp(15px, 1.36cqw, 17px);
+}
+.gw-examples {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 clamp(14px, 2cqw, 28px);
+  margin-top: 3px;
+}
+.gw-examples button {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 44px;
+  border: 0;
+  padding: 0;
+  background: none;
+  color: var(--lime);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.gw-examples button:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.gw-contact {
+  display: grid;
+  gap: clamp(14px, 1.6cqw, 20px);
+  padding: clamp(20px, 3cqw, 40px);
+  border: 1px solid var(--hair);
+  background:
+    linear-gradient(115deg, #1d231c 25%, transparent),
+    linear-gradient(#c1fa5d09 1px, transparent 1px) 0 0 / 28px 28px,
+    linear-gradient(90deg, #c1fa5d09 1px, transparent 1px) 0 0 / 28px 28px,
+    #161a16;
+}
+.gw-contact label {
+  display: grid;
+  gap: 6px;
+  font-weight: 500;
+  font-size: 14px;
+}
+.gw-contact :is(input:not([hidden], [type="hidden"]), textarea) {
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid #ffffff47;
+  border-radius: 3px;
+  padding: 10px 12px;
+  color: var(--paper);
+  font: 400 16px/1.4 'DM Sans', Arial, sans-serif;
+  background: var(--ink);
+}
+.gw-contact textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+.gw-contact :is(input, textarea):focus {
+  outline: 2px solid var(--lime);
+  outline-offset: 1px;
+}
+.gw-send {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 18px;
+}
+.gw-send button {
+  display: inline-flex;
+  align-items: center;
+  border: 0;
+  cursor: pointer;
+}
+.gw-send button:disabled {
+  cursor: wait;
+  opacity: 0.75;
+}
+.gw-send p:not(:empty) {
+  flex: 1 1 16ch;
+  font-size: 14px;
+}
+@container studio (max-width: 780px) {
+  .gw-development {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .gw-service .desc {
+    max-width: none;
+  }
+}

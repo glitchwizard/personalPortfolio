@@ -18,6 +18,13 @@
     </script>
   </head>
   <body>
+    <!-- Netlify discovers forms in the static HTML. Match the fields in ContactForm. -->
+    <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input name="name" type="text" />
+      <input name="email" type="email" />
+      <textarea name="message"></textarea>
+      <input name="bot-field" />
+    </form>
     <div id="react-app-root"></div>
     <noscript>Enable JavaScript to explore Charley McGowan’s portfolio, or visit <a href="https://github.com/glitchwizard">glitchwizard on GitHub</a>.</noscript>
   </body>
