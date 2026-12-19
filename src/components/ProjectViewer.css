@@ -77,7 +77,17 @@ html:has(.project-viewer[open]) {
   align-items: center;
   padding: 6px;
 }
-/* Registration marks sit outside the uncropped photo. */
+.project-visual[data-portrait='true'] {
+  justify-self: center;
+  width: min(100%, clamp(280px, 40dvh, 400px));
+}
+@media (max-width: 570px) {
+  .project-visual:has(source) {
+    justify-self: center;
+    width: min(100%, clamp(280px, 36dvh, 375px));
+  }
+}
+/* Registration marks sit outside the image. */
 .project-frame::before,
 .project-frame::after {
   content: '';

@@ -5,7 +5,7 @@ import { githubLink, PageLink } from './SiteNavigation';
 export default function SiteHeader({ closeLabel }) {
   return (
     <header className="gw-top" id={closeLabel ? undefined : 'top'}>
-      <PageLink className="gw-brand" href="#top" aria-label="Glitchwizard home">
+      <PageLink className="gw-brand" href="#top" aria-label="Glitchwizard home" preserveScroll>
         <svg className="gw-slashes" viewBox="0 0 23 21" aria-hidden="true">
           <path fill="currentColor" d="M8 1h5L5 20H0zm10 0h5l-8 19h-5z" />
         </svg>

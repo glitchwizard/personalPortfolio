@@ -17,7 +17,7 @@ export default function SelectedWork() {
         {projects.map((project) => (
           <article key={project.name}>
             <figure className="cover">
-              <img loading="lazy" src={project.image} alt="" width="960" height="624" />
+              <img loading="lazy" src={project.cover} alt="" width="960" height="624" />
             </figure>
             <div className="gw-meta gw-mono">
               <span>{project.field}</span>
@@ -48,9 +48,15 @@ export default function SelectedWork() {
               <p className="gw-mono">{active.field} · {active.years}</p>
               <h2>{active.name}</h2>
             </header>
-            <figure className="project-visual project-frame">
-              <img src={active.image} alt={active.alt} width="960" height="624" />
-            </figure>
+            <picture
+              className="project-visual project-frame"
+              data-portrait={active.screenshot.height > active.screenshot.width}
+            >
+              {active.mobileScreenshot && (
+                <source media="(max-width: 570px)" {...active.mobileScreenshot} />
+              )}
+              <img {...active.screenshot} />
+            </picture>
             <div className="project-story">
               {active.story.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
             </div>

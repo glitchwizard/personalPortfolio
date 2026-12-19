@@ -1,4 +1,5 @@
 import React from 'react';
+import PropTypes from 'prop-types';
 
 export const expandIcon = (
   <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
@@ -23,13 +24,20 @@ export const githubLink = (
   </a>
 );
 
-// Let the browser follow the fragment once the rest of the page is no longer inert.
-export function PageLink(props) {
+export function PageLink({ preserveScroll, ...props }) {
   function leaveViewer(event) {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     const viewer = event.currentTarget.closest('dialog');
-    if (viewer) viewer.close();
+    if (!viewer) return;
+
+    // The page stays in place behind the dialog. Following #top would move it.
+    if (preserveScroll) event.preventDefault();
+    viewer.close();
   }
 
   return <a {...props} onClick={leaveViewer} />;
 }
+
+PageLink.propTypes = {
+  preserveScroll: PropTypes.bool,
+};
