@@ -12,8 +12,11 @@ export default function Development() {
 
   return (
     <section className="gw-development" id="Development" aria-labelledby="development-heading">
-      <div>
+      <header className="gw-development-heading">
         <h2 id="development-heading">Glitchwizard <span>Development</span></h2>
+        <ContactForm />
+      </header>
+      <div className="gw-services">
         <div className="gw-service">
           <svg viewBox="0 0 32 32" aria-hidden="true">
             <rect x="2" y="5" width="28" height="22" rx="2" />
@@ -64,7 +67,6 @@ export default function Development() {
           </div>
         </div>
       </div>
-      <ContactForm />
       {viewer}
     </section>
   );

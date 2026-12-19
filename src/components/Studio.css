@@ -222,10 +222,10 @@ nav a,
 .gw-line {
   margin: 0 var(--pad);
   border-block: 1px solid var(--hair);
-  padding: 15px clamp(12px, 3cqw, 36px);
+  padding: 11px clamp(12px, 3cqw, 36px);
   display: flex;
-  gap: 10px;
-  justify-content: space-between;
+  gap: min(4cqw, 48px);
+  justify-content: center;
   align-items: center;
 }
 .gw-line i {
@@ -450,7 +450,7 @@ dialog .gw-top {
   padding-inline: max(4.5vw, (100% - 1180px) / 2);
   background: var(--ink);
 }
-.gw-top .gw-close {
+.gw-close {
   flex: none;
   display: grid;
   place-items: center;
@@ -577,7 +577,7 @@ dialog .gw-bottom a {
   }
   .gw-line {
     flex-wrap: wrap;
-    gap: 7px min(2cqw, 10px);
+    gap: 7px 3cqw;
   }
   .gw-line i {
     width: 4px;
