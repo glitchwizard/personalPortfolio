@@ -1,47 +1,23 @@
 import React from 'react';
 import Sculpture from './Sculpture';
-import { projects, records } from './work';
+import SiteHeader from './SiteHeader';
+import SiteFooter from './SiteFooter';
+import { externalArrow } from './SiteNavigation';
+import { records } from './work';
+import Development from './Development';
+import SelectedWork from './SelectedWork';
 import vinyl from '../assets/studio/vinyl.webp';
-import mechanism from '../assets/studio/mechanism.webp';
+import Marshmallow from './Marshmallow';
+import PhotoNotes from './PhotoNotes';
+// Still from Adam Williams’ SOAK 2026 video.
 import performance from '../assets/studio/circus-mc.jpg';
 import Sketchbook from './Sketchbook';
 import './Studio.css';
 
-const externalArrow = (
-  <svg className="ext" viewBox="0 0 20 20" aria-hidden="true">
-    <path d="M4 16 16 4M4.5 4H16v11.5" stroke="currentColor" strokeWidth="1.65" fill="none" />
-  </svg>
-);
-
-const githubLink = (
-  <a
-    className="gw-github"
-    href="https://github.com/glitchwizard"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    GitHub {externalArrow}
-  </a>
-);
-
 export default function App() {
   return (
     <div className="studio">
-      <header className="gw-top" id="top">
-        <div className="gw-brand">
-          <svg className="gw-slashes" viewBox="0 0 23 21" aria-hidden="true">
-            <path fill="currentColor" d="M8 1h5L5 20H0zm10 0h5l-8 19h-5z" />
-          </svg>
-          <span data-copy="glitchwizard" className="gw-echo">
-            glitchwizard
-          </span>
-        </div>
-        <nav aria-label="Portfolio">
-          <a href="#Portfolio">Work</a>
-          <a href="#About">About</a>
-          {githubLink}
-        </nav>
-      </header>
+      <SiteHeader />
       <main>
         <div className="gw-hero">
           <div className="gw-intro">
@@ -77,26 +53,13 @@ export default function App() {
           <i />
           <span>Art</span>
         </div>
+        <Development />
         <section className="gw-work" id="Portfolio" aria-labelledby="work-heading">
           <div className="section-heading">
             <h2 id="work-heading">Selected work</h2>
             <span className="gw-mono">2023 — 2026</span>
           </div>
-          <div className="gw-grid">
-            {projects.map((project) => (
-              <article key={project.name}>
-                <figure className="cover">
-                  <img loading="lazy" src={project.image} alt="" width="960" height="624" />
-                </figure>
-                <div className="gw-meta gw-mono">
-                  <span>{project.field}</span>
-                  <span>{project.years}</span>
-                </div>
-                <h3>{project.name}</h3>
-                <p className="desc">{project.description}</p>
-              </article>
-            ))}
-          </div>
+          <SelectedWork />
           <section className="gw-band" aria-labelledby="music">
             <figure className="print">
               <img loading="lazy" src={vinyl} alt="" />
@@ -131,20 +94,7 @@ export default function App() {
           <div className="section-heading">
             <h2>Stage &amp; sketchbook</h2>
           </div>
-          <article className="gw-machine">
-            <figure className="print">
-              <img loading="lazy" src={mechanism} alt="" />
-            </figure>
-            <div className="gw-mech-copy">
-              <div className="gw-mono">Mechanical design · Shanghai Disney</div>
-              <h3>Inside a 16-foot parade puppet</h3>
-              <p className="desc">
-                I designed the float chassis and the skeleton inside Marshmallow, the snow monster from{' '}
-                <em>Frozen</em>. Then I worked with the fabrication team to get the joints moving
-                smoothly.
-              </p>
-            </div>
-          </article>
+          <Marshmallow />
           <div className="gw-twins">
             <article>
               <figure className="cover gw-pl">
@@ -157,7 +107,7 @@ export default function App() {
                 />
               </figure>
               <h3>Circus MC</h3>
-              <p className="desc">SOAK 2026 · Video by Adam Williams</p>
+              <p className="desc">SOAK 2026</p>
             </article>
             <Sketchbook />
           </div>
@@ -172,11 +122,7 @@ export default function App() {
           </p>
         </section>
       </main>
-      <footer className="gw-bottom">
-        <span className="gw-mono">Charley McGowan · glitchwizard.dev</span>
-        {githubLink}
-        <a href="#top">Back to top ↑</a>
-      </footer>
+      <SiteFooter notes={<PhotoNotes />} />
     </div>
   );
 }

@@ -17,6 +17,8 @@ import alchemy from '../assets/studio/sketchbook/alchemy.webp';
 import alchemySmall from '../assets/studio/sketchbook/alchemy-small.webp';
 import waves from '../assets/studio/sketchbook/waves.webp';
 import wavesSmall from '../assets/studio/sketchbook/waves-small.webp';
+import SiteHeader from './SiteHeader';
+import SiteFooter from './SiteFooter';
 import './Sketchbook.css';
 
 const pages = [
@@ -140,27 +142,7 @@ export default function Sketchbook() {
         onClose={() => setIndex(null)}
         onKeyDown={onKeyDown}
       >
-        <div className="book-bar">
-          <h3 id="book-title">
-            <svg className="gw-slashes" viewBox="0 0 23 21" aria-hidden="true">
-              <path fill="currentColor" d="M8 1h5L5 20H0zm10 0h5l-8 19h-5z" />
-            </svg>
-            Sketchbook
-          </h3>
-          <span className="gw-mono book-count" role="status" aria-atomic="true">
-            <b>{pageNumber(index + 1)}</b> / {pageNumber(pages.length)}
-          </span>
-          <button
-            type="button"
-            className="book-control book-close"
-            aria-label="Close gallery"
-            onClick={() => dialog.current.close()}
-          >
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M5 5l14 14M5 19L19 5" />
-            </svg>
-          </button>
-        </div>
+        <SiteHeader closeLabel="Close gallery" />
         {page && (
           <React.Fragment>
             <div className="book-stage">
@@ -210,6 +192,14 @@ export default function Sketchbook() {
             </div>
           </React.Fragment>
         )}
+        <SiteFooter>
+          <span className="gw-mono book-count">
+            <span id="book-title">Sketchbook</span>
+            <span role="status" aria-atomic="true">
+              <b>{pageNumber(index + 1)}</b> / {pageNumber(pages.length)}
+            </span>
+          </span>
+        </SiteFooter>
       </dialog>
     </article>
   );

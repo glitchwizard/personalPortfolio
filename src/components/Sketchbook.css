@@ -44,9 +44,7 @@
 }
 
 .book-heading,
-.book-open,
-.book-bar,
-.book-bar h3 {
+.book-open {
   display: flex;
   align-items: center;
   gap: 10px;
@@ -96,28 +94,18 @@ html:has(.book-viewer[open]) {
   border: 0;
   color: var(--paper);
   background: radial-gradient(63% 68% at center, #222821, #101210 95%);
-  padding: 0 clamp(14px, 3vw, 46px) max(18px, env(safe-area-inset-bottom));
+  padding: 0;
   overscroll-behavior: contain;
 }
 .book-viewer[open] {
   display: grid;
-  grid-template-rows: auto minmax(0, 1fr) auto;
+  grid-template-rows: auto minmax(0, 1fr) auto auto;
   gap: clamp(12px, 2.4vh, 24px);
 }
-.book-bar {
-  gap: clamp(12px, 2vw, 25px);
-  border-bottom: 1px solid var(--hair);
-  min-height: clamp(60px, 8vh, 76px);
-}
-.book-bar h3 {
-  font-size: clamp(20px, 3vw, 23px);
-}
-.book-bar .gw-slashes {
-  width: 20px;
-}
 .book-count {
-  margin-left: auto;
-  font-size: 13px;
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
   white-space: nowrap;
 }
 .book-count b {
@@ -130,7 +118,7 @@ html:has(.book-viewer[open]) {
   gap: clamp(10px, 2vw, 24px);
   align-items: center;
   justify-items: center;
-  width: min(100%, 1000px);
+  width: min(100% - 32px, 1000px);
   justify-self: center;
   min-height: 0;
 }
@@ -153,16 +141,11 @@ html:has(.book-viewer[open]) {
   border-radius: 50%;
   font-size: 21px;
 }
-.book-viewer .book-close {
-  width: 44px;
-  height: 44px;
-  font-size: 17px;
-}
 .book-strip {
   display: flex;
   justify-content: center;
   margin-inline: auto;
-  width: min(100%, 532px);
+  width: min(100% - 28px, 532px);
 }
 .book-strip button {
   flex: 1;
@@ -211,10 +194,6 @@ html:has(.book-viewer[open]) {
 @media (max-height: 530px) {
   .book-viewer[open] {
     gap: 6px;
-    padding-bottom: max(6px, env(safe-area-inset-bottom));
-  }
-  .book-bar {
-    min-height: 50px;
   }
   .book-strip {
     max-width: 380px;
