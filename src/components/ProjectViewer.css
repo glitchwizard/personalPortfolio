@@ -66,6 +66,92 @@ html:has(.project-viewer[open]) {
 .project-story p + p {
   margin-top: 1em;
 }
+.project-story a {
+  min-height: 44px;
+  margin-top: 1em;
+  color: var(--lime);
+  font-weight: 600;
+}
+.project-story a:is(:hover, :focus-visible) {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.project-demo video {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.demo-switch,
+.demo-jumps {
+  display: flex;
+  margin-inline: 6px;
+}
+.demo-switch {
+  margin-top: 8px;
+}
+.demo-switch button,
+.demo-jumps :is(button, select) {
+  cursor: pointer;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+}
+.demo-switch button,
+.demo-jumps :is(label, button) {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+}
+.demo-switch button {
+  flex: 1;
+  justify-content: center;
+  min-height: 48px;
+  font-size: 16px;
+  font-weight: 600;
+  border-bottom: 2px solid var(--hair);
+}
+.demo-switch button[aria-pressed='true'] {
+  color: var(--lime);
+  border-color: currentColor;
+  background: linear-gradient(transparent, #c1fa5d0d);
+}
+.demo-jumps {
+  justify-content: space-between;
+  margin-top: 4px;
+  font-size: 14px;
+  color: var(--quiet);
+}
+.demo-jumps label {
+  cursor: pointer;
+}
+.demo-jumps select {
+  height: 44px;
+  width: 8em;
+}
+.demo-jumps button {
+  color: var(--paper);
+}
+.demo-jumps button svg {
+  color: var(--lime);
+}
+.project-demo :is(button, label):is(:hover, :focus-within) {
+  color: var(--lime);
+}
+@container project (max-width: 420px) {
+  .demo-switch button {
+    font-size: 14px;
+  }
+  .demo-jumps {
+    font-size: 13px;
+  }
+  .demo-jumps :is(button, label),
+  .demo-switch button {
+    gap: 5px;
+  }
+}
 .project-visual {
   grid-area: visual;
   isolation: isolate;

@@ -11,7 +11,7 @@ export default function SelectedWork() {
       <div className="gw-grid">
         {projects.map((project) => (
           <article key={project.name}>
-            <figure className="cover">
+            <figure className="cover" data-fit={project.coverFit}>
               <img loading="lazy" src={project.cover} alt="" width="960" height="624" />
             </figure>
             <div className="gw-meta gw-mono">
