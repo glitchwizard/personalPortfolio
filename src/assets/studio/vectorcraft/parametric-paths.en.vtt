@@ -1,0 +1,221 @@
+WEBVTT
+
+00:00:00.699 --> 00:00:04.439
+When I resize this blue line,
+watch the orange one.
+
+00:00:04.472 --> 00:00:07.872
+It grows too,
+even though it points a different way.
+
+00:00:08.267 --> 00:00:13.443
+Press V for Selection. Click the blue
+stroke, then Shift-click the orange one.
+
+00:00:13.782 --> 00:00:18.795
+In Properties, hover over the icons
+under Relations. Click Equal.
+
+00:00:18.937 --> 00:00:20.766
+The short stroke grows.
+
+00:00:21.232 --> 00:00:25.344
+Click away.
+Press Option D for Parametric Dimension,
+
+00:00:25.377 --> 00:00:27.360
+then click the middle of the blue line.
+
+00:00:27.792 --> 00:00:30.777
+Move above it
+and click to place the arrows.
+
+00:00:30.810 --> 00:00:34.407
+Type two hundred sixty-five points,
+and press Return.
+
+00:00:34.839 --> 00:00:38.432
+Both lengths change.
+The angles stay different.
+
+00:00:38.899 --> 00:00:43.750
+Here's a faster way to apply a rule.
+Press V and select the blue line.
+
+00:00:44.019 --> 00:00:47.871
+Hold Control and Command together
+before you press the mouse button.
+
+00:00:48.303 --> 00:00:53.223
+Keep it down and drag toward Parallel.
+Release when the rim lights up.
+
+00:00:56.232 --> 00:00:58.881
+Coincident keeps two points together.
+
+00:00:58.914 --> 00:01:02.395
+Press A for Direct Selection
+and click one endpoint.
+
+00:01:02.826 --> 00:01:04.728
+Shift-click the other endpoint.
+
+00:01:05.067 --> 00:01:07.108
+Choose Coincident in Properties.
+
+00:01:07.540 --> 00:01:11.474
+The two tips meet,
+but each stroke is still a separate path.
+
+00:01:12.299 --> 00:01:14.712
+Select a circle and a straight stroke.
+
+00:01:15.248 --> 00:01:16.418
+Click Tangent.
+
+00:01:16.618 --> 00:01:18.833
+The line just touches the rim.
+
+00:01:19.299 --> 00:01:23.000
+Press P and find Auto
+Relations in Pen properties.
+
+00:01:23.270 --> 00:01:27.888
+With it off, draw a nearly level line.
+The slight slope stays.
+
+00:01:28.157 --> 00:01:33.681
+Turn it on and start another line.
+Pause when you see Horizontal, then click.
+
+00:01:34.113 --> 00:01:38.895
+Press Escape to finish.
+That suggestion became a persistent rule.
+
+00:01:39.633 --> 00:01:42.874
+Let's make two strokes in this
+wordmark resize together.
+
+00:01:42.988 --> 00:01:47.878
+Watch the cyan line under the letter Z,
+and the pink line under the R.
+
+00:01:48.133 --> 00:01:51.502
+From the Window menu,
+open Parametric Relations.
+
+00:01:51.779 --> 00:01:55.031
+Under Parameters, type
+pulse in the Name field.
+
+00:01:55.215 --> 00:01:58.793
+That's a name we choose, so
+we can reuse one measurement.
+
+00:01:59.070 --> 00:02:01.695
+In Formula, enter forty points.
+
+00:02:02.077 --> 00:02:03.704
+Click Set parameter.
+
+00:02:03.981 --> 00:02:09.892
+Pulse now stores forty points. Nothing
+moves until we connect it to the artwork.
+
+00:02:10.833 --> 00:02:12.564
+Click Pick on canvas.
+
+00:02:12.609 --> 00:02:15.374
+Click the cyan stroke, then the pink one.
+
+00:02:15.489 --> 00:02:16.686
+Choose Equal.
+
+00:02:16.801 --> 00:02:20.099
+The little equals signs tell
+us their lengths are linked.
+
+00:02:22.633 --> 00:02:24.643
+Click Pick on canvas again.
+
+00:02:25.025 --> 00:02:28.509
+Select just the cyan
+stroke, and choose Distance.
+
+00:02:28.786 --> 00:02:32.329
+In Value, type pulse + 39 pt.
+
+00:02:32.443 --> 00:02:34.488
+That's forty plus thirty-nine.
+
+00:02:34.870 --> 00:02:38.041
+Click Place on canvas,
+then click below the line.
+
+00:02:38.086 --> 00:02:41.466
+The formula sets the length
+to seventy-nine points.
+
+00:02:43.433 --> 00:02:45.316
+Let's check the pink stroke.
+
+00:02:45.430 --> 00:02:49.263
+Click Pick on canvas, select
+pink, and choose Distance.
+
+00:02:49.644 --> 00:02:51.306
+Check Reference only.
+
+00:02:51.583 --> 00:02:55.114
+Click Place on canvas, then
+click below the pink stroke.
+
+00:02:55.159 --> 00:02:59.712
+The parentheses mean this number
+reports the length. It doesn't set it.
+
+00:03:02.833 --> 00:03:05.412
+Now click pulse in the parameter list.
+
+00:03:05.457 --> 00:03:08.849
+In Formula, replace
+forty with sixty points.
+
+00:03:09.126 --> 00:03:10.846
+Click Set parameter.
+
+00:03:11.227 --> 00:03:14.712
+Sixty plus thirty-nine gives
+us ninety-nine points.
+
+00:03:15.093 --> 00:03:17.324
+Equal brings the pink stroke along.
+
+00:03:17.705 --> 00:03:21.202
+Click the eye beside Drawing rules
+to hide the measurements.
+
+00:03:21.583 --> 00:03:23.849
+The two strokes are still linked.
+
+00:03:26.433 --> 00:03:30.208
+Here's the finished logo, with
+every measurement group turned on.
+
+00:03:30.392 --> 00:03:34.178
+Twelve named parameters
+feed 138 drawing rules.
+
+00:03:34.223 --> 00:03:37.359
+Look at pulse. It's still sixty points.
+
+00:03:37.404 --> 00:03:39.716
+The spike uses that full value.
+
+00:03:39.761 --> 00:03:44.616
+The short bar takes half, plus four
+points. That's thirty-four.
+
+00:03:44.892 --> 00:03:48.749
+Change one number, and each
+detail follows its own formula.

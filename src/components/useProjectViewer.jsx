@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import ProjectViewer from './ProjectViewer';
-import { PageLink } from './SiteNavigation';
+import { externalArrow, PageLink } from './SiteNavigation';
 
 export default function useProjectViewer() {
   const [active, setActive] = useState(null);
@@ -21,17 +21,26 @@ export default function useProjectViewer() {
           <p className="gw-mono">{active.field} · {active.years}</p>
           <h2>{active.name}</h2>
         </header>
-        <picture
-          className="project-visual project-frame"
-          data-portrait={active.screenshot.height > active.screenshot.width}
-        >
-          {active.mobileScreenshot && (
-            <source media="(max-width: 570px)" {...active.mobileScreenshot} />
-          )}
-          <img {...active.screenshot} />
-        </picture>
+        {active.Visual ? (
+          <active.Visual />
+        ) : (
+          <picture
+            className="project-visual project-frame"
+            data-portrait={active.screenshot.height > active.screenshot.width}
+          >
+            {active.mobileScreenshot && (
+              <source media="(max-width: 570px)" {...active.mobileScreenshot} />
+            )}
+            <img {...active.screenshot} />
+          </picture>
+        )}
         <div className="project-story">
           {active.story.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+          {active.contribution && (
+            <a href={active.contribution.url} target="_blank" rel="noopener noreferrer">
+              {active.contribution.label} {externalArrow}
+            </a>
+          )}
         </div>
       </div>
     </ProjectViewer>

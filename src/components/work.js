@@ -3,7 +3,8 @@ import plentiful from '../assets/studio/plentiful.webp';
 import slate from '../assets/studio/slate.webp';
 import pets from '../assets/studio/pets.webp';
 import detritus from '../assets/studio/detritus.webp';
-import hydraw from '../assets/studio/hydraw.webp';
+import wordmark from '../assets/studio/vectorcraft/wordmark.svg';
+import VectorCraftVideos from './VectorCraftVideos';
 import agileScreen from '../assets/studio/screens/agile.webp';
 import plentifulScreen from '../assets/studio/screens/plentiful.webp';
 import plentifulMobile from '../assets/studio/screens/plentiful-mobile.webp';
@@ -12,7 +13,6 @@ import slateMobile from '../assets/studio/screens/slate-mobile.webp';
 import petsScreen from '../assets/studio/screens/pets.webp';
 import petsMobile from '../assets/studio/screens/pets-mobile.webp';
 import detritusScreen from '../assets/studio/screens/detritus.webp';
-import hydrawScreen from '../assets/studio/screens/hydraw.webp';
 
 export const projects = [
   {
@@ -117,23 +117,23 @@ export const projects = [
       'A phone camera experiment for mapping litter. Take a picture, see what the detector picked up, and correct what it missed.',
   },
   {
-    name: 'HyDraw',
-    field: 'Design tools',
+    name: 'VectorCraft',
+    field: 'Parametric modeling',
     years: '2026',
-    cover: hydraw,
-    screenshot: {
-      src: hydrawScreen,
-      width: 2840,
-      height: 1780,
-      alt: 'HyDraw’s drafting sheet with dimensions and two views of a slotted mounting plate.',
+    cover: wordmark,
+    coverFit: 'contain',
+    Visual: VectorCraftVideos,
+    contribution: {
+      url: 'https://github.com/storytold/vectorcraft/pull/14885',
+      label: 'View pull request #14885',
     },
     story: [
-      'When I’m drawing, I want to be able to say, “Keep these two lines parallel,” then pick up the pen and keep drawing.',
-      'HyDraw is a vector drawing app I’m prototyping for Mac and iPad. I built the geometry solver that figures out which points need to move when you change a measurement.',
-      'Say you draw two lines and set their lengths equal. Change the length of one and the other follows. Save the drawing, come back to it later and that rule is still there.',
+      'I built and submitted parametric modeling tools for VectorCraft. You can link parts of a drawing together, define measurements with formulas, and have the artwork update as you make changes.',
+      'In my Glitchwizard wordmark, I linked the cyan stroke under the Z to the pink one under the R. When I change one number, both strokes grow from 79 to 99 points.',
+      'Equal length is one of 19 geometric relations in my submission. I also added 12 dimension types, including distance, angle, and arc length.',
     ],
     description:
-      'I’m prototyping a drawing app where I can sketch with the precision of CAD and style the same lines as vector art.',
+      'I submitted parametric modeling tools for VectorCraft. Link two strokes in a drawing, change the length of one, and the other follows.',
   },
 ];
 

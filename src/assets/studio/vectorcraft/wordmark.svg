@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="340" viewBox="0 0 1280 340">
+  <title>Glitchwizard • Wordmark</title>
+  <desc>GLITCHWIZARD • Parametric type study</desc>
+  <g id="Night">
+    <rect id="Ground" x="0" y="0" width="1280" height="340" fill="#030316"/>
+  </g>
+  <g id="Construction">
+    <path id="G_upper_bowl" data-name="G upper bowl" d="M180 172 L274 172 C274 120.085 231.915 78 180 78 C128.085 78 86 120.085 86 172 Z" fill="none" stroke="#01eff6" stroke-width="1.5" stroke-miterlimit="10"/>
+    <path id="G_lower_bowl" data-name="G lower bowl" d="M180 172 L86 172 C86 223.915 128.085 266 180 266 C231.915 266 274 223.915 274 172 Z" fill="none" stroke="#ff0088" stroke-width="1.5" stroke-miterlimit="10"/>
+    <circle id="G_aperture" data-name="G aperture" cx="180" cy="172" r="50" fill="none" stroke="#ffca13" stroke-width="1.5" stroke-miterlimit="10"/>
+    <line id="G_equator" data-name="G equator" x1="69" y1="172" x2="291" y2="172" fill="none" stroke="#01eff6" stroke-miterlimit="10"/>
+    <ellipse id="D_aperture" data-name="D aperture" cx="1137" cy="154" rx="36" ry="46" fill="none" stroke="#01eff6" stroke-width="1.5" stroke-miterlimit="10"/>
+    <line id="D_axis" data-name="D axis" x1="1137" y1="84" x2="1137" y2="226" fill="none" stroke="#ff0088" stroke-miterlimit="10"/>
+    <line id="T_center" data-name="T center" x1="423" y1="60" x2="423" y2="132" fill="none" stroke="#ff0088" stroke-miterlimit="10"/>
+    <line id="H_bar_axis" data-name="H bar axis" x1="507" y1="150" x2="650" y2="150" fill="none" stroke="#01eff6" stroke-miterlimit="10"/>
+    <line id="Cap_line" data-name="Cap line" x1="311" y1="78" x2="857" y2="78" fill="none" stroke="#01eff6" stroke-miterlimit="10"/>
+    <line id="Foot_line" data-name="Foot line" x1="269" y1="228" x2="827" y2="228" fill="none" stroke="#ff0088" stroke-miterlimit="10"/>
+  </g>
+  <g id="Cover___hide_to_see_guides" data-name="Cover • hide to see guides">
+    <rect id="Guide_cover" data-name="Guide cover" x="0" y="0" width="1280" height="340" fill="#030316"/>
+  </g>
+  <g id="Edge_light" data-name="Edge light">
+    <polygon id="G_reflection" data-name="G reflection" points="78,172 120,113 146,113 112,172 137,221 107,220" fill="#ff0088"/>
+    <polygon id="G_spark" data-name="G spark" points="113,231 158,231 179,272 144,237 112,236" fill="#ff0088"/>
+    <polygon id="W_reflection" data-name="W reflection" points="635,272 659,228 670,228" fill="#ff0088"/>
+    <polygon id="D_reflection" data-name="D reflection" points="1180,78 1193,78 1225,108 1212,126 1202,204 1164,230 1147,230 1163,208 1187,191 1204,111" fill="#ff0088"/>
+  </g>
+  <g id="GLITCH">
+    <polygon id="G" points="157,78 245,78 202,129 204,108 175,108 130,172 155,200 165,200 169,207 180,180 193,172 155,172 174,144 225,144 203,217 179,272 150,233 138,233 139,221 118,220 86,172" fill="#fff8e5"/>
+    <polygon id="L" points="252,78 287,78 245,203 257,196 304,181 290,227 234,228 203,242" fill="#fff8e5"/>
+    <polygon id="I___Glitch" data-name="I • Glitch" points="336,78 368,78 330.601,228 298.601,228" fill="#fff8e5"/>
+    <polygon id="T" points="378,78 468,78 448,107 426,107 401,215 357,266 396,107 387,107 364,115" fill="#fff8e5"/>
+    <polygon id="C" points="481,78 552,78 543,110 509,133 517,107 488,107 462,195 489,195 493,186 528,163 517,211 504,227 445,227 440,217 428,216 454,110" fill="#fff8e5"/>
+    <polygon id="H" points="559,78 589,78 573,134 595,134 611,78 642,78 608,215 568,266 590,166 564,166 555,217 542,219 519,232" fill="#fff8e5"/>
+  </g>
+  <g id="WIZARD">
+    <polygon id="W" points="650,67 677,67 669,163 712,81 722,81 726,169 760,78 794,78 730,224 722,224 702,248 699,160 663,234 635,272" fill="#ffca13"/>
+    <polygon id="I___Wizard" data-name="I • Wizard" points="802,78 834,78 782.351,228 750.351,228" fill="#ffca13"/>
+    <polygon id="Z" points="846,78 932,78 840,198 896,186 879,225 789,234 804,202 881,105 867,105 832,112" fill="#ffca13"/>
+    <path id="A" d="M952 78 L992 78 L998 225 L962 229 L966 206 L970 188 L936 192 L925 220 L919 221 L869 269 Z M967 108 L941 163 L968 161 Z" fill="#ffca13"/>
+    <path id="R" d="M1007 78 L1085 78 L1109 100 L1097 148 L1068 163 L1102 271 L1039 169 L1034 215 L1001 231 L1024 98 Z M1039 106 L1050 113 L1042 146 L1049 141 L1069 135 L1077 106 Z" fill="#ffca13"/>
+    <path id="D" d="M1101 78 L1185 78 L1217 108 L1196 198 L1169 217 L1152 217 L1148 228 L1120 229 L1096 245 L1120 99 Z M1137 108 L1150 115 L1130 200 L1137 200 L1140 194 L1164 185 L1178 108 Z" fill="#ffca13"/>
+  </g>
+  <g id="Signal_cuts" data-name="Signal cuts">
+    <polygon id="G_upper_cut" data-name="G upper cut" points="101,117 143,117 140,122 98,122" fill="#030316"/>
+    <polygon id="G_upper_trace" data-name="G upper trace" points="84,108 104,108 102,118 82,118" fill="#01eff6"/>
+    <polygon id="G_upper_flick" data-name="G upper flick" points="102,113 131,110 125,118 96,118" fill="#ff0088"/>
+    <polygon id="G_break" data-name="G break" points="65,169 102,169 112,182 75,182" fill="#030316"/>
+    <rect id="G_echo" data-name="G echo" x="67" y="125" width="15" height="8" fill="#01eff6"/>
+    <polygon id="G_lower_trace" data-name="G lower trace" points="76,169 102,169 112,182 54,182 56,179 70,178" fill="#01eff6"/>
+    <polygon id="G_edge" data-name="G edge" points="91,188 130,187 144,192 90,192" fill="#fff8e5"/>
+    <polygon id="L_break" data-name="L break" points="225,129 275,129 271,141 221,141" fill="#030316"/>
+    <polygon id="L_shifted_slice" data-name="L shifted slice" points="225,129 285,128 281,139 222,141" fill="#fff8e5"/>
+    <polygon id="L_cut" data-name="L cut" points="220,133 248,133 245,141 217,141" fill="#030316"/>
+    <rect id="L_nick" data-name="L nick" x="253" y="142" width="14" height="2" fill="#ff0088"/>
+    <polygon id="I_cut" data-name="I cut" points="312,148 357,148 354,160 309,160" fill="#030316"/>
+    <polygon id="I_signal" data-name="I signal" points="326,152 360,152 358,160 324,160" fill="#ff0088"/>
+    <polygon id="I_light" data-name="I light" points="293,156 333,152 331,160 295,158" fill="#01eff6"/>
+    <polygon id="T_cut" data-name="T cut" points="375,145 421,145 417,158 371,158" fill="#030316"/>
+    <polygon id="T_offset" data-name="T offset" points="368,146 426,146 422,158 386,158 389,151 367,150" fill="#fff8e5"/>
+    <rect id="T_nick" data-name="T nick" x="369" y="147" width="16" height="2" fill="#ff0088"/>
+    <polygon id="C_cut" data-name="C cut" points="439,128 488,128 485,140 436,140" fill="#030316"/>
+    <polygon id="C_offset" data-name="C offset" points="437,131 489,131 487,139 460,139 463,134 436,134" fill="#fff8e5"/>
+    <polygon id="H_cut" data-name="H cut" points="524,138 574,138 569,155 519,155" fill="#030316"/>
+    <polygon id="H_offset" data-name="H offset" points="537,138 572,138 569,148 534,148" fill="#fff8e5"/>
+    <polygon id="H_cut_east" data-name="H cut east" points="608,140 672,140 667,156 603,156" fill="#030316"/>
+    <polygon id="H_lip" data-name="H lip" points="593,147 625,147 624,155 592,155" fill="#fff8e5"/>
+    <rect id="W_cap_cut" data-name="W cap cut" x="636" y="142" width="49" height="5" fill="#030316"/>
+    <polygon id="W_nick" data-name="W nick" points="673,198 708,198 705,204 670,204" fill="#030316"/>
+    <polygon id="W_dash" data-name="W dash" points="697,192 716,192 714,197 695,197" fill="#ff0088"/>
+    <polygon id="W_tip" data-name="W tip" points="611,228 660,228 657,235 608,235" fill="#030316"/>
+    <polygon id="WI_fault" data-name="WI fault" points="768,133 833,133 828,147 763,147" fill="#030316"/>
+    <polygon id="WI_light" data-name="WI light" points="796,133 823,133 820,141 793,141" fill="#01eff6"/>
+    <polygon id="Z_fault" data-name="Z fault" points="855,143 903,143 898,153 850,153" fill="#030316"/>
+    <polygon id="Z_spark" data-name="Z spark" points="867,148 921,148 919,152 865,152" fill="#ffca13"/>
+    <polygon id="A_fault" data-name="A fault" points="900,167 945,167 941,177 896,177" fill="#030316"/>
+    <polygon id="AR_fault" data-name="AR fault" points="987,162 1025,162 1024,169 986,169" fill="#030316"/>
+    <polygon id="R_nick" data-name="R nick" points="1094,124 1121,124 1119,132 1092,132" fill="#030316"/>
+    <polygon id="R_fault" data-name="R fault" points="1078,193 1120,193 1118,201 1076,201" fill="#030316"/>
+    <polygon id="D_nick" data-name="D nick" points="1197,129 1228,129 1226,133 1195,133" fill="#030316"/>
+    <polygon id="D_fault" data-name="D fault" points="1170,150 1218,150 1216,160 1168,160" fill="#030316"/>
+  </g>
+  <g id="Live_signal" data-name="Live signal">
+    <rect id="H_pink" data-name="H pink" x="515" y="147" width="39" height="6" fill="#ff0088"/>
+    <rect id="H_cyan" data-name="H cyan" x="547" y="145" width="24" height="6" fill="#01eff6"/>
+    <rect id="Bridge_pink" data-name="Bridge pink" x="619" y="139" width="40" height="7" fill="#ff0088"/>
+    <rect id="W_cyan" data-name="W cyan" x="617" y="229" width="43" height="5" fill="#01eff6"/>
+    <rect id="WI_pink" data-name="WI pink" x="785" y="138" width="40" height="8" fill="#ff0088"/>
+    <rect id="WI_cyan" data-name="WI cyan" x="757" y="139" width="38" height="5" fill="#01eff6"/>
+    <rect id="Z_cyan" data-name="Z cyan" x="862" y="145" width="22" height="3" fill="#01eff6"/>
+    <rect id="Z_pink" data-name="Z pink" x="897" y="148" width="20" height="3" fill="#ff0088"/>
+    <rect id="A_pink" data-name="A pink" x="881" y="169" width="62" height="6" fill="#ff0088"/>
+    <rect id="AR_pink" data-name="AR pink" x="997" y="161" width="26" height="7" fill="#ff0088"/>
+    <rect id="AR_cyan" data-name="AR cyan" x="987" y="163" width="22" height="4" fill="#01eff6"/>
+    <rect id="R_pink" data-name="R pink" x="1095" y="127" width="35" height="4" fill="#ff0088"/>
+    <rect id="RD_pink" data-name="RD pink" x="1076" y="194" width="39" height="5" fill="#ff0088"/>
+    <rect id="D_cyan" data-name="D cyan" x="1160" y="152" width="67" height="6" fill="#01eff6"/>
+    <rect id="D_lip" data-name="D lip" x="1160" y="150" width="27" height="3" fill="#fff8e5"/>
+    <rect id="I_cap" data-name="I cap" x="706" y="66" width="42" height="5" fill="#ff0088"/>
+    <rect id="I_accent" data-name="I accent" x="735" y="66" width="13" height="5" fill="#01eff6"/>
+  </g>
+  <g id="Trailing_edges" data-name="Trailing edges">
+    <path id="L_sweep_in" data-name="L sweep in" d="M241 241 C253 241 266 239 278 239" fill="none" stroke="#01eff6" stroke-width="5.5" stroke-miterlimit="10"/>
+    <path id="L_sweep_out" data-name="L sweep out" d="M278 239 C290 239 306 241 318 241" fill="none" stroke="#01eff6" stroke-width="5.5" stroke-miterlimit="10"/>
+    <line id="L_bend" data-name="L bend" x1="316" y1="231" x2="349" y2="231" fill="none" stroke="#ff0088" stroke-width="7" stroke-miterlimit="10"/>
+    <path id="L_return" data-name="L return" d="M349 231 C350 223 354 225 354 218" fill="none" stroke="#ff0088" stroke-width="7" stroke-miterlimit="10"/>
+    <path id="H_trailing_edge" data-name="H trailing edge" d="M407 233 C433 233 473 237 499 237" fill="none" stroke="#ff0088" stroke-width="5" stroke-miterlimit="10"/>
+    <line id="H_tip" data-name="H tip" x1="499" y1="237" x2="521" y2="237" fill="none" stroke="#01eff6" stroke-width="5" stroke-miterlimit="10"/>
+    <line id="H_return" data-name="H return" x1="487" y1="246" x2="521" y2="246" fill="none" stroke="#01eff6" stroke-width="4" stroke-miterlimit="10"/>
+    <line id="Z_trailing_edge" data-name="Z trailing edge" x1="777" y1="241" x2="856" y2="241" fill="none" stroke="#01eff6" stroke-width="3" stroke-miterlimit="10"/>
+    <line id="Z_tip" data-name="Z tip" x1="841" y1="246" x2="869" y2="246" fill="none" stroke="#ff0088" stroke-width="12" stroke-miterlimit="10"/>
+    <line id="R_trailing_edge" data-name="R trailing edge" x1="975" y1="240" x2="1054" y2="240" fill="none" stroke="#ff0088" stroke-width="6" stroke-miterlimit="10"/>
+    <line id="R_tip" data-name="R tip" x1="1045" y1="233" x2="1062" y2="233" fill="none" stroke="#ff0088" stroke-width="9" stroke-miterlimit="10"/>
+  </g>
+</svg>

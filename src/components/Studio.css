@@ -298,6 +298,22 @@ h2 {
   display: block;
   object-fit: cover;
 }
+.cover[data-fit='contain'] {
+  background: #030316;
+}
+.cover[data-fit='contain'] img {
+  object-fit: contain;
+}
+.cover[data-fit='contain']::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(#70f6ff13 1px, transparent 1px) center / 8% 12%,
+    linear-gradient(90deg, #70f6ff13 1px, transparent 1px) center / 8% 12%;
+  mask-image: linear-gradient(black, transparent 42% 58%, black);
+  pointer-events: none;
+}
 .gw-meta {
   display: flex;
   align-items: baseline;
