@@ -1,809 +1,819 @@
 WEBVTT
 
-00:00:00.733 --> 00:00:04.473
+00:00:00.350 --> 00:00:02.990
+This is parametric design in VectorCraft.
+
+00:00:03.230 --> 00:00:06.020
+You can link parts of your artwork
+with simple rules,
+
+00:00:06.250 --> 00:00:08.680
+like keeping two strokes the same length.
+
+00:00:09.666 --> 00:00:13.406
 When I resize this blue line,
 watch the orange one.
 
-00:00:04.506 --> 00:00:07.906
+00:00:13.439 --> 00:00:16.839
 It grows too,
 even though it points a different way.
 
-00:00:08.442 --> 00:00:12.890
+00:00:17.375 --> 00:00:21.823
 Parametric design means deciding
 what should stay true when you edit.
 
-00:00:12.923 --> 00:00:17.600
+00:00:21.856 --> 00:00:26.533
 A relation links the shapes.
 A dimension gives you a number to change.
 
-00:00:18.666 --> 00:00:23.366
+00:00:27.599 --> 00:00:32.299
 Equal gives two lines the same length.
 Let's start with unequal strokes.
 
-00:00:23.635 --> 00:00:28.811
+00:00:32.568 --> 00:00:37.744
 Press V for Selection. Click the blue
 stroke, then Shift-click the orange one.
 
-00:00:29.150 --> 00:00:34.163
+00:00:38.083 --> 00:00:43.096
 In Properties, hover over the icons
 under Relations. Click Equal.
 
-00:00:34.305 --> 00:00:36.327
+00:00:43.238 --> 00:00:45.260
 The short stroke grows.
 
-00:00:36.360 --> 00:00:39.759
+00:00:45.293 --> 00:00:48.692
 Those little equals signs
 show the link is still active.
 
-00:00:40.800 --> 00:00:44.912
+00:00:49.733 --> 00:00:53.845
 Click away.
 Press Option D for Parametric Dimension,
 
-00:00:44.945 --> 00:00:46.928
+00:00:53.878 --> 00:00:55.861
 then click the middle of the blue line.
 
-00:00:47.360 --> 00:00:50.345
+00:00:56.293 --> 00:00:59.278
 Move above it
 and click to place the arrows.
 
-00:00:50.378 --> 00:00:53.975
+00:00:59.311 --> 00:01:02.908
 Type two hundred sixty-five points,
 and press Return.
 
-00:00:54.407 --> 00:00:58.147
+00:01:03.340 --> 00:01:07.080
 Both lengths change.
 The angles stay different.
 
-00:00:58.180 --> 00:01:00.221
+00:01:07.113 --> 00:01:09.154
 Press Escape to leave the tool.
 
-00:01:01.266 --> 00:01:04.944
+00:01:10.199 --> 00:01:13.877
 For stripes that run in the same
 direction, select two lines.
 
-00:01:05.144 --> 00:01:06.302
+00:01:14.077 --> 00:01:15.235
 Click Parallel.
 
-00:01:06.572 --> 00:01:10.981
+00:01:15.505 --> 00:01:19.914
 The gap is still free. Neither line
 has to match the other's length.
 
-00:01:12.000 --> 00:01:15.237
+00:01:20.933 --> 00:01:24.170
 For a square corner,
 start with two straight segments.
 
-00:01:15.669 --> 00:01:17.083
+00:01:24.602 --> 00:01:26.016
 Choose Perpendicular.
 
-00:01:17.422 --> 00:01:19.537
+00:01:26.355 --> 00:01:28.470
 Watch the orange line turn.
 
-00:01:19.570 --> 00:01:23.898
+00:01:28.503 --> 00:01:32.831
 The directions are ninety degrees apart,
 even when the ends don't touch.
 
-00:01:24.933 --> 00:01:27.880
+00:01:33.866 --> 00:01:36.813
 To level the top of a letter,
 select that edge.
 
-00:01:28.149 --> 00:01:29.505
+00:01:37.082 --> 00:01:38.438
 Choose Horizontal.
 
-00:01:29.937 --> 00:01:34.648
+00:01:38.870 --> 00:01:43.581
 Both endpoints share a height.
 You can also use two separate points.
 
-00:01:35.666 --> 00:01:38.485
+00:01:44.599 --> 00:01:47.418
 To straighten a leaning stem,
 select the line.
 
-00:01:38.754 --> 00:01:39.994
+00:01:47.687 --> 00:01:48.927
 Choose Vertical.
 
-00:01:40.264 --> 00:01:44.963
+00:01:49.197 --> 00:01:53.896
 The ends line up from top to bottom.
 Its length is still yours to set.
 
-00:01:46.000 --> 00:01:49.910
+00:01:54.933 --> 00:01:58.843
 Imagine a line interrupted by a gap.
 Select both pieces.
 
-00:01:50.180 --> 00:01:51.524
+00:01:59.113 --> 00:02:00.457
 Click Collinear.
 
-00:01:51.956 --> 00:01:56.505
+00:02:00.889 --> 00:02:05.438
 Now a single ruler would line up
 with both. The gap stays open.
 
-00:01:57.533 --> 00:02:00.143
+00:02:06.466 --> 00:02:09.076
 Choose one stroke as
 your stationary guide.
 
-00:02:00.412 --> 00:02:01.378
+00:02:09.195 --> 00:02:10.311
 Click Fix.
 
-00:02:01.411 --> 00:02:06.180
+00:02:10.344 --> 00:02:15.113
 Try to drag it. The lock keeps the stroke
 in place while you edit its neighbors.
 
-00:02:07.200 --> 00:02:12.051
+00:02:16.133 --> 00:02:20.984
 Here's a faster way to apply a rule.
 Press V and select the blue line.
 
-00:02:12.320 --> 00:02:16.172
+00:02:21.253 --> 00:02:25.105
 Hold Control and Command together
 before you press the mouse button.
 
-00:02:16.604 --> 00:02:21.524
+00:02:25.537 --> 00:02:30.457
 Keep it down and drag toward Parallel.
 Release when the rim lights up.
 
-00:02:21.794 --> 00:02:26.110
+00:02:30.727 --> 00:02:35.043
 With only two lines here, VectorCraft
 can pick the other one for you.
 
-00:02:27.133 --> 00:02:29.782
+00:02:36.066 --> 00:02:38.715
 Coincident keeps two points together.
 
-00:02:29.815 --> 00:02:33.296
+00:02:38.748 --> 00:02:42.229
 Press A for Direct Selection
 and click one endpoint.
 
-00:02:33.727 --> 00:02:35.629
+00:02:42.660 --> 00:02:44.562
 Shift-click the other endpoint.
 
-00:02:35.968 --> 00:02:38.009
+00:02:44.901 --> 00:02:46.942
 Choose Coincident in Properties.
 
-00:02:38.441 --> 00:02:42.375
+00:02:47.374 --> 00:02:51.308
 The two tips meet,
 but each stroke is still a separate path.
 
-00:02:43.400 --> 00:02:47.937
+00:02:52.333 --> 00:02:56.870
 For a point that can move along a line,
 open the three dots under Relations.
 
-00:02:48.369 --> 00:02:52.732
+00:02:57.302 --> 00:03:01.665
 Choose Pick on canvas.
 Click the blue line away from its ends.
 
-00:02:53.268 --> 00:02:57.295
+00:03:02.201 --> 00:03:06.228
 Click the left endpoint of the orange
 line, then choose Coincident.
 
-00:02:57.831 --> 00:03:03.053
+00:03:06.764 --> 00:03:11.986
 Only the point needs to land on the line.
 Its position along that line is free.
 
-00:03:04.066 --> 00:03:08.824
+00:03:12.999 --> 00:03:17.757
 To release a constraint, find it under
 Drawing rules and click its trash icon.
 
-00:03:09.093 --> 00:03:13.317
+00:03:18.026 --> 00:03:22.250
 The point stays put.
 Your next edit can move it off the line.
 
-00:03:14.333 --> 00:03:17.535
+00:03:23.266 --> 00:03:26.468
 For a centered attachment,
 pick a line and a point.
 
-00:03:17.804 --> 00:03:18.998
+00:03:26.737 --> 00:03:27.931
 Click Midpoint.
 
-00:03:19.198 --> 00:03:21.870
+00:03:28.131 --> 00:03:30.803
 The point lands halfway between the ends.
 
-00:03:21.903 --> 00:03:24.745
+00:03:30.836 --> 00:03:33.678
 It stays centered as
 the line changes length.
 
-00:03:25.800 --> 00:03:29.192
+00:03:34.733 --> 00:03:38.125
 For mirrored sides,
 select the two strokes first.
 
-00:03:29.225 --> 00:03:31.254
+00:03:38.158 --> 00:03:40.187
 Add the green centerline last.
 
-00:03:31.524 --> 00:03:32.845
+00:03:40.457 --> 00:03:41.778
 Click Symmetric.
 
-00:03:33.045 --> 00:03:35.299
+00:03:41.978 --> 00:03:44.232
 The last line acts as a mirror.
 
-00:03:35.332 --> 00:03:39.230
+00:03:44.265 --> 00:03:48.163
 The two sides face opposite ways
 at matching distances from it.
 
-00:03:40.266 --> 00:03:44.269
+00:03:49.199 --> 00:03:53.202
 For a slanted frame, pick four
 corners in order around the outside.
 
-00:03:44.538 --> 00:03:45.987
+00:03:53.471 --> 00:03:54.920
 Choose Parallelogram.
 
-00:03:46.326 --> 00:03:51.653
+00:03:55.259 --> 00:04:00.586
 Each side matches its opposite in length
 and direction. The corners can still lean.
 
-00:03:52.666 --> 00:03:56.193
+00:04:01.599 --> 00:04:05.126
 For rings around a common center,
 select the two circles.
 
-00:03:56.532 --> 00:03:57.877
+00:04:05.465 --> 00:04:06.810
 Choose Concentric.
 
-00:03:58.146 --> 00:04:03.264
+00:04:07.079 --> 00:04:12.197
 Watch the smaller ring move. The centers
 line up, and the sizes stay different.
 
-00:04:04.333 --> 00:04:07.489
+00:04:13.266 --> 00:04:16.422
 To put two arcs on the same circle,
 select both.
 
-00:04:07.920 --> 00:04:09.207
+00:04:16.853 --> 00:04:18.140
 Choose Coradial.
 
-00:04:09.639 --> 00:04:12.624
+00:04:18.572 --> 00:04:21.557
 Here,
 the complete circles overlap exactly.
 
-00:04:12.657 --> 00:04:16.045
+00:04:21.590 --> 00:04:24.978
 They share a center and a radius,
 so you see one outline.
 
-00:04:17.066 --> 00:04:19.479
+00:04:25.999 --> 00:04:28.412
 Select a circle and a straight stroke.
 
-00:04:20.015 --> 00:04:21.185
+00:04:28.948 --> 00:04:30.118
 Click Tangent.
 
-00:04:21.385 --> 00:04:23.744
+00:04:30.318 --> 00:04:32.677
 The line just touches the rim.
 
-00:04:23.777 --> 00:04:27.385
+00:04:32.710 --> 00:04:36.318
 Use this for a straight edge
 that flows into a rounded end.
 
-00:04:28.400 --> 00:04:31.974
+00:04:37.333 --> 00:04:40.907
 To attach a spoke,
 pick the circle and the loose endpoint.
 
-00:04:32.405 --> 00:04:33.901
+00:04:41.338 --> 00:04:42.834
 Choose Point on circle.
 
-00:04:33.996 --> 00:04:38.394
+00:04:42.929 --> 00:04:47.327
 The tip sits on the circumference.
 The stroke can meet it at an angle.
 
-00:04:39.400 --> 00:04:43.078
+00:04:48.333 --> 00:04:52.011
 For an oval badge, pick its ellipse
 and the end of the stroke.
 
-00:04:43.510 --> 00:04:45.237
+00:04:52.443 --> 00:04:54.170
 Choose Point on ellipse.
 
-00:04:45.577 --> 00:04:50.137
+00:04:54.510 --> 00:04:59.070
 The endpoint follows the oval's outline,
 even when the two radii differ.
 
-00:04:51.200 --> 00:04:54.429
+00:05:00.133 --> 00:05:03.362
 You can attach a point
 along a freeform path, too.
 
-00:04:54.462 --> 00:04:56.260
+00:05:03.395 --> 00:05:05.193
 Pick the curve and the endpoint.
 
-00:04:56.459 --> 00:04:58.059
+00:05:05.392 --> 00:05:06.992
 Choose Point on spline.
 
-00:04:58.259 --> 00:05:02.123
+00:05:07.192 --> 00:05:11.056
 The tip lands on the curve without
 needing an existing anchor there.
 
-00:05:03.133 --> 00:05:06.289
+00:05:12.066 --> 00:05:15.222
 Let's compare three ways
 to join the same two curves.
 
-00:05:06.720 --> 00:05:09.481
+00:05:15.653 --> 00:05:18.414
 Select both and choose Spline contact.
 
-00:05:09.751 --> 00:05:13.595
+00:05:18.684 --> 00:05:22.528
 The nearest ends meet.
 Look at the corner in the middle.
 
-00:05:13.628 --> 00:05:16.099
+00:05:22.561 --> 00:05:25.032
 Contact alone allows that kink.
 
-00:05:17.133 --> 00:05:19.325
+00:05:26.066 --> 00:05:28.258
 Start again with the same two curves.
 
-00:05:19.594 --> 00:05:21.496
+00:05:28.527 --> 00:05:30.429
 This time, choose Tangent.
 
-00:05:21.696 --> 00:05:26.063
+00:05:30.629 --> 00:05:34.996
 Trace the join with your eye. Both
 curves leave it in the same direction,
 
-00:05:26.096 --> 00:05:28.195
+00:05:35.029 --> 00:05:37.128
 though one can bend more sharply.
 
-00:05:29.266 --> 00:05:32.572
+00:05:38.199 --> 00:05:41.505
 For a flowing silhouette,
 select the two curves again.
 
-00:05:32.842 --> 00:05:34.465
+00:05:41.775 --> 00:05:43.398
 Choose Smooth curvature.
 
-00:05:34.897 --> 00:05:38.974
+00:05:43.830 --> 00:05:47.907
 Now the direction and the tightness
 of the bend match at the join.
 
-00:05:39.007 --> 00:05:41.535
+00:05:47.940 --> 00:05:50.468
 Look at how the middle
 of the stroke changes.
 
-00:05:42.600 --> 00:05:46.301
+00:05:51.533 --> 00:05:55.234
 Press P and find Auto
 Relations in Pen properties.
 
-00:05:46.571 --> 00:05:51.189
+00:05:55.504 --> 00:06:00.122
 With it off, draw a nearly level line.
 The slight slope stays.
 
-00:05:51.458 --> 00:05:56.982
+00:06:00.391 --> 00:06:05.915
 Turn it on and start another line.
 Pause when you see Horizontal, then click.
 
-00:05:57.414 --> 00:06:02.196
+00:06:06.347 --> 00:06:11.129
 Press Escape to finish.
 That suggestion became a persistent rule.
 
-00:06:02.465 --> 00:06:05.137
+00:06:11.398 --> 00:06:14.070
 You can switch it off
 partway through a path.
 
-00:06:05.170 --> 00:06:10.141
+00:06:14.103 --> 00:06:19.074
 Here, the first edge stays horizontal,
 and I draw the second freely.
 
-00:06:10.174 --> 00:06:12.981
+00:06:19.107 --> 00:06:21.914
 Turning it back on preserves
 that first rule.
 
-00:06:14.000 --> 00:06:18.425
+00:06:22.933 --> 00:06:27.358
 A dimension lets you specify a size.
 Press Option D.
 
-00:06:18.458 --> 00:06:21.997
+00:06:27.391 --> 00:06:30.930
 Click a line, then move above
 it to preview the measurement.
 
-00:06:22.266 --> 00:06:26.390
+00:06:31.199 --> 00:06:35.323
 Click to place it.
 Type four inches and press Return.
 
-00:06:26.423 --> 00:06:28.545
+00:06:35.356 --> 00:06:37.478
 The drawing adjusts to your value.
 
-00:06:28.687 --> 00:06:30.627
+00:06:37.620 --> 00:06:39.560
 The tool stays active.
 
-00:06:30.660 --> 00:06:34.106
+00:06:39.593 --> 00:06:43.039
 This time, click the two
 endpoints of the orange line.
 
-00:06:34.376 --> 00:06:39.284
+00:06:43.309 --> 00:06:48.217
 Place the label below, type a hundred
 ninety-two pixels, and press Return.
 
-00:06:39.554 --> 00:06:44.056
+00:06:48.487 --> 00:06:52.989
 Press Escape to finish.
 Each label remembers the units you typed.
 
-00:06:45.066 --> 00:06:47.924
+00:06:53.999 --> 00:06:56.857
 The full panel gives
 you more ways to measure.
 
-00:06:47.957 --> 00:06:50.520
+00:06:56.890 --> 00:06:59.453
 Select a sloping line
 and choose Distance.
 
-00:06:50.952 --> 00:06:54.108
+00:06:59.885 --> 00:07:03.041
 Enter two hundred thirty-five
 points and click Apply.
 
-00:06:54.540 --> 00:06:59.239
+00:07:03.473 --> 00:07:08.172
 The arrows follow the slope. You're
 setting the full length from tip to tip.
 
-00:07:00.266 --> 00:07:05.279
+00:07:09.199 --> 00:07:14.212
 To fit a diagonal inside a column, select
 the line and choose Horizontal distance.
 
-00:07:05.549 --> 00:07:08.367
+00:07:14.482 --> 00:07:17.300
 Enter a hundred eighty-six
 points and apply it.
 
-00:07:08.706 --> 00:07:13.000
+00:07:17.639 --> 00:07:21.933
 Read the arrows across the top.
 Only the width is specified.
 
-00:07:14.066 --> 00:07:17.338
+00:07:22.999 --> 00:07:26.271
 For the same starting slope,
 choose Vertical distance.
 
-00:07:17.677 --> 00:07:19.834
+00:07:26.610 --> 00:07:28.767
 Set a hundred forty-six points.
 
-00:07:20.173 --> 00:07:22.671
+00:07:29.106 --> 00:07:31.604
 Follow the arrows from top to bottom.
 
-00:07:22.704 --> 00:07:26.382
+00:07:31.637 --> 00:07:35.315
 This controls the change in height
 while the line can still lean.
 
-00:07:27.400 --> 00:07:31.914
+00:07:36.333 --> 00:07:40.847
 To control a wedge, select its two
 straight sides and choose Angle.
 
-00:07:32.450 --> 00:07:35.072
+00:07:41.383 --> 00:07:44.005
 Enter fifty degrees, then click Apply.
 
-00:07:35.608 --> 00:07:40.180
+00:07:44.541 --> 00:07:49.113
 Read the arc at the corner. The number
 controls the opening between the sides.
 
-00:07:41.200 --> 00:07:43.628
-For a point offset from a sloping edge,
+00:07:50.273 --> 00:07:52.561
+For a point offset from a line,
 
-00:07:43.661 --> 00:07:47.049
+00:07:52.594 --> 00:07:55.982
 pick the edge and the point.
 Choose Normal distance.
 
-00:07:47.191 --> 00:07:49.278
+00:07:56.124 --> 00:07:58.211
 Apply a hundred and ten points.
 
-00:07:49.548 --> 00:07:51.976
+00:07:58.481 --> 00:08:00.909
 The arrows meet the edge
 at a right angle.
 
-00:07:52.009 --> 00:07:55.002
+00:08:00.942 --> 00:08:03.935
 That's the shortest distance
 from the point to the line.
 
-00:07:56.066 --> 00:07:59.400
+00:08:04.999 --> 00:08:08.333
 Normal distance also works
 between parallel lines.
 
-00:07:59.433 --> 00:08:01.184
+00:08:08.366 --> 00:08:10.117
 Select both and choose it.
 
-00:08:01.453 --> 00:08:03.970
+00:08:10.386 --> 00:08:12.903
 Enter eighty-four points and click Apply.
 
-00:08:04.506 --> 00:08:08.475
+00:08:13.439 --> 00:08:17.408
 The measurement runs straight
 across the gap, even on a diagonal.
 
-00:08:09.533 --> 00:08:12.240
+00:08:18.466 --> 00:08:21.173
 Imagine one half of a mirrored design.
 
-00:08:12.273 --> 00:08:16.404
+00:08:21.206 --> 00:08:25.337
 Select the centerline and an outer point.
 Choose Double distance.
 
-00:08:16.603 --> 00:08:18.203
+00:08:25.536 --> 00:08:27.136
 Enter two hundred points.
 
-00:08:18.473 --> 00:08:21.714
+00:08:27.406 --> 00:08:30.647
 The point sits one hundred
 points from the axis.
 
-00:08:21.747 --> 00:08:24.775
+00:08:30.680 --> 00:08:33.708
 You entered the full width,
 and drew just half.
 
-00:08:25.800 --> 00:08:28.143
+00:08:34.733 --> 00:08:37.076
 Select a circle and choose Radius.
 
-00:08:28.412 --> 00:08:30.395
+00:08:37.345 --> 00:08:39.328
 Apply seventy-two points.
 
-00:08:30.537 --> 00:08:32.687
+00:08:39.470 --> 00:08:41.620
 Read from the center to the rim.
 
-00:08:32.720 --> 00:08:37.048
+00:08:41.653 --> 00:08:45.981
 This is useful when you know how far
 the edge should sit from a center mark.
 
-00:08:38.066 --> 00:08:41.314
+00:08:46.999 --> 00:08:50.247
 When you know the full width instead,
 choose Diameter.
 
-00:08:41.746 --> 00:08:43.915
+00:08:50.679 --> 00:08:52.848
 Set two hundred forty-eight points.
 
-00:08:44.184 --> 00:08:46.822
+00:08:53.117 --> 00:08:55.755
 The arrows span the circle
 through its center.
 
-00:08:46.855 --> 00:08:49.453
+00:08:55.788 --> 00:08:58.386
 Its radius is half
 the number you entered.
 
-00:08:50.466 --> 00:08:55.665
+00:08:59.399 --> 00:09:04.598
 To leave breathing room between two
 circles, select both and choose Clearance.
 
-00:08:56.201 --> 00:08:58.730
+00:09:05.134 --> 00:09:07.663
 Enter thirty-six points and apply it.
 
-00:08:59.069 --> 00:09:01.544
+00:09:08.002 --> 00:09:10.477
 Look between the nearest edges.
 
-00:09:01.577 --> 00:09:05.893
+00:09:10.510 --> 00:09:14.826
 That's the gap you're controlling,
 even with different sized circles.
 
-00:09:06.933 --> 00:09:11.041
+00:09:15.866 --> 00:09:19.974
 For a stroke that bends,
 select the curve and choose Arc length.
 
-00:09:11.310 --> 00:09:13.641
+00:09:20.243 --> 00:09:22.574
 Apply three hundred forty points.
 
-00:09:14.073 --> 00:09:16.885
+00:09:23.006 --> 00:09:25.818
 Imagine laying a thread along the stroke.
 
-00:09:16.918 --> 00:09:20.224
+00:09:25.851 --> 00:09:29.157
 The number measures that thread,
 including the bend.
 
-00:09:21.266 --> 00:09:25.513
+00:09:30.199 --> 00:09:34.446
 For a live rectangle,
 select the whole shape. Choose Width.
 
-00:09:25.852 --> 00:09:29.216
+00:09:34.785 --> 00:09:38.149
 Enter two hundred twenty-two
 points and click Apply.
 
-00:09:29.753 --> 00:09:31.589
+00:09:38.686 --> 00:09:40.522
 The sides adjust together.
 
-00:09:31.622 --> 00:09:35.579
+00:09:40.555 --> 00:09:44.512
 You can size the rectangle without
 selecting individual anchors.
 
-00:09:36.600 --> 00:09:40.510
+00:09:45.533 --> 00:09:49.443
 To size the other side,
 select the rectangle and choose Height.
 
-00:09:40.942 --> 00:09:43.146
+00:09:49.875 --> 00:09:52.079
 Enter two hundred fifteen points.
 
-00:09:43.345 --> 00:09:47.306
+00:09:52.278 --> 00:09:56.239
 The vertical arrows show the result.
 On a live ellipse,
 
-00:09:47.339 --> 00:09:51.702
+00:09:56.272 --> 00:10:00.635
 these two size controls give
 you the horizontal and vertical radii.
 
-00:09:52.733 --> 00:09:55.289
+00:10:01.666 --> 00:10:04.222
 If several dimensions
 should change together,
 
-00:09:55.322 --> 00:09:59.232
+00:10:04.255 --> 00:10:08.165
 give the number a name.
 Under Parameters, type arm.
 
-00:09:59.664 --> 00:10:04.050
+00:10:08.597 --> 00:10:12.983
 Set the formula to ninety-six points.
 Click Set parameter.
 
-00:10:04.320 --> 00:10:08.079
+00:10:13.253 --> 00:10:17.012
 Pick the long edge on the right
 of this upright and choose Distance.
 
-00:10:08.615 --> 00:10:13.594
+00:10:17.548 --> 00:10:22.527
 Type arm. Choose Place on canvas,
 then click where you want the label.
 
-00:10:14.600 --> 00:10:19.811
+00:10:23.533 --> 00:10:28.744
 Suppose a slanted edge should be shorter
 than the arm. Pick it and choose Distance.
 
-00:10:20.080 --> 00:10:25.465
+00:10:29.013 --> 00:10:34.398
 Type arm, an asterisk, and zero
 point eight one. Apply the formula.
 
-00:10:25.560 --> 00:10:28.847
+00:10:34.493 --> 00:10:37.780
 The slope now measures
 eighty-one percent of the arm.
 
-00:10:28.880 --> 00:10:31.560
+00:10:37.813 --> 00:10:40.493
 Change the arm,
 and that proportion holds.
 
-00:10:32.600 --> 00:10:35.946
+00:10:41.533 --> 00:10:44.879
 To check the result without
 adding another size requirement,
 
-00:10:35.979 --> 00:10:38.507
+00:10:44.912 --> 00:10:47.440
 pick a short slope and choose Distance.
 
-00:10:38.939 --> 00:10:43.523
+00:10:47.872 --> 00:10:52.456
 Check Reference only and place it.
 The parentheses mark a readout.
 
-00:10:43.792 --> 00:10:48.074
+00:10:52.725 --> 00:10:57.007
 Now select arm and reduce
 its formula to seventy-six points.
 
-00:10:48.610 --> 00:10:50.911
+00:10:57.543 --> 00:10:59.844
 Click Set parameter.
 
-00:10:50.944 --> 00:10:54.808
+00:10:59.877 --> 00:11:03.741
 The linked edges resize,
 and the readout updates with them.
 
-00:10:55.866 --> 00:10:59.966
+00:11:04.799 --> 00:11:08.899
 When a number covers your artwork,
 drag the label into clear space.
 
-00:10:59.999 --> 00:11:01.785
+00:11:08.932 --> 00:11:10.718
 The measurement stays attached.
 
-00:11:02.054 --> 00:11:05.349
+00:11:10.987 --> 00:11:14.282
 Click the label to inspect
 the formula behind the number.
 
-00:11:06.400 --> 00:11:11.278
+00:11:15.333 --> 00:11:20.211
 Here's a finished wordmark with many
 rules. Open the menu beside the eye.
 
-00:11:11.311 --> 00:11:14.734
+00:11:20.244 --> 00:11:23.667
 Keep Linear for straight lengths,
 or Angular for angles.
 
-00:11:15.270 --> 00:11:17.919
+00:11:24.203 --> 00:11:26.852
 Circular isolates the round details.
 
-00:11:17.952 --> 00:11:22.907
+00:11:26.885 --> 00:11:31.840
 Curve Length shows the sweep under the L.
 Shape Size leaves the live shapes.
 
-00:11:23.339 --> 00:11:26.197
+00:11:32.272 --> 00:11:35.130
 Use Relation Icons to find the links.
 
-00:11:26.230 --> 00:11:31.162
+00:11:35.163 --> 00:11:40.095
 Click the eye to hide everything, then
 click again to restore that combination.
 
-00:11:32.267 --> 00:11:35.508
+00:11:41.267 --> 00:11:44.508
 Let's make two strokes in this
 wordmark resize together.
 
-00:11:35.622 --> 00:11:40.512
+00:11:44.622 --> 00:11:49.512
 Watch the cyan line under the letter Z,
 and the pink line under the R.
 
-00:11:40.767 --> 00:11:44.136
+00:11:49.767 --> 00:11:53.136
 From the Window menu,
 open Parametric Relations.
 
-00:11:44.413 --> 00:11:47.665
+00:11:53.413 --> 00:11:56.665
 Under Parameters, type
 pulse in the Name field.
 
-00:11:47.849 --> 00:11:51.427
+00:11:56.849 --> 00:12:00.427
 That's a name we choose, so
 we can reuse one measurement.
 
-00:11:51.704 --> 00:11:54.329
+00:12:00.704 --> 00:12:03.329
 In Formula, enter forty points.
 
-00:11:54.711 --> 00:11:56.338
+00:12:03.711 --> 00:12:05.338
 Click Set parameter.
 
-00:11:56.615 --> 00:12:02.526
+00:12:05.615 --> 00:12:11.526
 Pulse now stores forty points. Nothing
 moves until we connect it to the artwork.
 
-00:12:03.467 --> 00:12:05.198
+00:12:12.467 --> 00:12:14.198
 Click Pick on canvas.
 
-00:12:05.243 --> 00:12:08.008
+00:12:14.243 --> 00:12:17.008
 Click the cyan stroke, then the pink one.
 
-00:12:08.123 --> 00:12:09.320
+00:12:17.123 --> 00:12:18.320
 Choose Equal.
 
-00:12:09.435 --> 00:12:12.733
+00:12:18.435 --> 00:12:21.733
 The little equals signs tell
 us their lengths are linked.
 
-00:12:15.267 --> 00:12:17.277
+00:12:24.267 --> 00:12:26.277
 Click Pick on canvas again.
 
-00:12:17.659 --> 00:12:21.143
+00:12:26.659 --> 00:12:30.143
 Select just the cyan
 stroke, and choose Distance.
 
-00:12:21.420 --> 00:12:24.963
+00:12:30.420 --> 00:12:33.963
 In Value, type pulse + 39 pt.
 
-00:12:25.077 --> 00:12:27.122
+00:12:34.077 --> 00:12:36.122
 That's forty plus thirty-nine.
 
-00:12:27.504 --> 00:12:30.675
+00:12:36.504 --> 00:12:39.675
 Click Place on canvas,
 then click below the line.
 
-00:12:30.720 --> 00:12:34.100
+00:12:39.720 --> 00:12:43.100
 The formula sets the length
 to seventy-nine points.
 
-00:12:36.067 --> 00:12:37.950
+00:12:45.067 --> 00:12:46.950
 Let's check the pink stroke.
 
-00:12:38.064 --> 00:12:41.897
+00:12:47.064 --> 00:12:50.897
 Click Pick on canvas, select
 pink, and choose Distance.
 
-00:12:42.278 --> 00:12:43.940
+00:12:51.278 --> 00:12:52.940
 Check Reference only.
 
-00:12:44.217 --> 00:12:47.748
+00:12:53.217 --> 00:12:56.748
 Click Place on canvas, then
 click below the pink stroke.
 
-00:12:47.793 --> 00:12:52.346
+00:12:56.793 --> 00:13:01.346
 The parentheses mean this number
 reports the length. It doesn't set it.
 
-00:12:55.467 --> 00:12:58.046
+00:13:04.467 --> 00:13:07.046
 Now click pulse in the parameter list.
 
-00:12:58.091 --> 00:13:01.483
+00:13:07.091 --> 00:13:10.483
 In Formula, replace
 forty with sixty points.
 
-00:13:01.760 --> 00:13:03.480
+00:13:10.760 --> 00:13:12.480
 Click Set parameter.
 
-00:13:03.861 --> 00:13:07.346
+00:13:12.861 --> 00:13:16.346
 Sixty plus thirty-nine gives
 us ninety-nine points.
 
-00:13:07.727 --> 00:13:09.958
+00:13:16.727 --> 00:13:18.958
 Equal brings the pink stroke along.
 
-00:13:10.339 --> 00:13:13.836
+00:13:19.339 --> 00:13:22.836
 Click the eye beside Drawing rules
 to hide the measurements.
 
-00:13:14.217 --> 00:13:16.483
+00:13:23.217 --> 00:13:25.483
 The two strokes are still linked.
 
-00:13:19.067 --> 00:13:22.842
+00:13:28.067 --> 00:13:31.842
 Here's the finished logo, with
 every measurement group turned on.
 
-00:13:23.026 --> 00:13:26.812
+00:13:32.026 --> 00:13:35.812
 Twelve named parameters
 feed 138 drawing rules.
 
-00:13:26.857 --> 00:13:29.993
+00:13:35.857 --> 00:13:38.993
 Look at pulse. It's still sixty points.
 
-00:13:30.038 --> 00:13:32.350
+00:13:39.038 --> 00:13:41.350
 The spike uses that full value.
 
-00:13:32.395 --> 00:13:37.250
+00:13:41.395 --> 00:13:46.250
 The short bar takes half, plus four
 points. That's thirty-four.
 
-00:13:37.526 --> 00:13:41.383
+00:13:46.526 --> 00:13:50.383
 Change one number, and each
 detail follows its own formula.
