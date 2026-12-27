@@ -4,7 +4,7 @@ import demoCaptions from '../assets/studio/vectorcraft/parametric-paths.en.vtt';
 import wordmark from '../assets/studio/vectorcraft/definitions.png';
 import tutorial from '../assets/studio/vectorcraft/parametric-design.mp4';
 import tutorialCaptions from '../assets/studio/vectorcraft/parametric-design.en.vtt';
-import wheel from '../assets/studio/vectorcraft/relation-wheel.png';
+import tutorialPoster from '../assets/studio/vectorcraft/parametric-design.webp';
 import chapters from '../assets/studio/vectorcraft/chapters.json';
 
 const videos = [
@@ -19,10 +19,10 @@ const videos = [
   },
   {
     label: 'Full tutorial',
-    title: 'Introducing parametric design',
-    duration: '13:47',
+    title: 'Parametric design in VectorCraft',
+    duration: '13:56',
     src: tutorial,
-    poster: wheel,
+    poster: tutorialPoster,
     captions: tutorialCaptions,
     chapters: chapters.tutorial,
   },
